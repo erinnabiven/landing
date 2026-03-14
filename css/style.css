@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@import url("components/container.css");
+
+
+@import url("components/banner");
+
+body{
+	font-family: 'Inter', sans-serif;
+	font-size: 18px;
+}
+
+h1, h2, h3{
+	font-family: 'Space Grotesk', sans-serif;
+	font-weight: 600;
+	letter-spacing: 1px;
+}
+
+.coach {
+    border-radius: 50%;
+}
+
+.btn-blue {
+    display: inline-block;
+    padding: 12px 30px; 
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff; 
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+    border: none;
+    border-radius: 8px; 
+    text-decoration: none; 
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+.btn-blue:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 12px rgba(0,0,0,0.2); 
+    background: linear-gradient(135deg, #00bfff, #1e90ff); 
+}
+
+.banner {
+    background-image: url(../../images/background.jpeg);
+    color: white;
+    padding: 150px 0px;
+}
+
+.card{
+    background-image: url(../../images/Paris.png);
+    background-color: grey;
+    display: flex;
+}
